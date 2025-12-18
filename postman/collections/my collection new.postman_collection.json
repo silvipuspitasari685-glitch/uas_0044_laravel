@@ -1,0 +1,525 @@
+{
+  "info": {
+    "_postman_id": "5548a528-d79b-4d06-aa12-518921b31cdc",
+    "name": "my collection new",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "http://127.0.0.1:8000/api/login",
+      "id": "e866da97-193c-459c-a8cb-d1ae69a159d5",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text",
+            "uuid": "5db09566-159f-410f-834c-b8b95b2e682b"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text",
+            "uuid": "576cbf17-fb32-42ab-929b-ed0c1284d3a9"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"silvi@gmail.com\",\r\n    \"password\": \"password123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/produk/create",
+      "id": "e5bc8895-c8d3-424d-81e0-4f7a61a72da6",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_produk\": \"Serum glow Gluten Glowing\",\r\n    \"harga\": 190000,\r\n    \"stok\": 80,\r\n    \"kategori_id\": 5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/produk/create",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "produk",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/produk/read",
+      "id": "4d43de43-2600-4c57-97cd-a43baf5cdc41",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/produk/read",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "produk",
+            "read"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/produk/update/3",
+      "id": "9ad4e430-ad16-4505-9e64-dc658d8c6258",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_produk\": \"Serum glow Gluten Glowing\",\r\n    \"harga\": 175000,\r\n    \"stok\": 15,\r\n    \"kategori_id\": 5\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/produk/update/3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "produk",
+            "update",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": " http://127.0.0.1:8000/api/produk/delete/2",
+      "id": "773440e2-1821-4328-ac52-2cbacbd47814",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/produk/delete/2",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "produk",
+            "delete",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/kategori/create",
+      "id": "846b11a8-79b9-41a7-9121-caaff5c34241",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text",
+            "uuid": "4de1da47-8521-4892-aead-41dadcfd9cf5"
+          },
+          {
+            "key": "Accept-Charset",
+            "value": "application/json",
+            "type": "text",
+            "uuid": "82037a7f-8009-46e0-a28f-52417ec8f39b"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_kategori\": \"Skincare Glow\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/kategori/create",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "kategori",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/kategori/read",
+      "id": "cd5ad8b0-e961-47fa-bbe7-ea85f9c3a761",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/kategori/read",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "kategori",
+            "read"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/kategori/update/2",
+      "id": "ce1d5439-d69c-45bd-ae2c-56736ca67482",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_kategori\": \"Perawatan Wajah\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/kategori/update/2",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "kategori",
+            "update",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/kategori/delete/4",
+      "id": "4f2374d7-9fb9-4f17-9c6a-aedcbe97103f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/kategori/delete/4",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "kategori",
+            "delete",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/pelanggan/create",
+      "id": "5406d692-80b9-4da0-9aec-11cbf15c9bb2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text",
+            "uuid": "916acecd-d7c8-450a-9ae5-c2449cb7bd05"
+          },
+          {
+            "key": "Accept-Charset",
+            "value": "application/json",
+            "type": "text",
+            "uuid": "62c4f154-bd01-4f9e-8aa4-c824a5da7f8c"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_pelanggan\": \"Silvi Puspitasari\",\r\n    \"email\": \"silvi@gmail.com\",\r\n    \"telepon\": \"08123456789\",\r\n    \"alamat\": \"Jakarta\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/pelanggan/create",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "pelanggan",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/pelanggan/read",
+      "id": "4c9986fc-30bc-4922-83d0-25b907c9ad13",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/pelanggan/read",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "pelanggan",
+            "read"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/pelanggan/update/2",
+      "id": "7d9a862a-dd79-47f9-aa66-a3c5044411eb",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|CoJEMp84CtNOac3Egq9HCBCPlZbuW3aHed0K0ncidbfa9ca9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_pelanggan\": \"Aditya Pratama\",\r\n    \"alamat\": \"Jl. Gatot Subroto No. 10, Bandung\",\r\n    \"nomor_telepon\": \"081234567890\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/pelanggan/update/2",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "pelanggan",
+            "update",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
